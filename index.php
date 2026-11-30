@@ -17,10 +17,13 @@ $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
     <img src="images/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam']; ?>" width="300">
     </div>
     <h3><?php echo $product['naam']; ?></h3>
-    <p class="prijs">&euro; <?php echo $product['prijs']; ?></p>
+     <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
     <a href="detail.php?id=<?php echo $product['id']; ?>" class="knop">Bekijk</a>
+   
 </div>
    <?php } ?>
+
+   
 </div>
 <!-- greif
 <div class="product">
