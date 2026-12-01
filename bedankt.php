@@ -11,12 +11,14 @@ $stmt->execute([$_POST['product_id'] ?? 0]);
 $product = $stmt->fetch();
 ?>
 <?php include "included/header.php"; ?>
-
-<h2>Bedankt, <?php echo $voornaam; ?>!</h2>
-<p>Je bestelling van de <strong><?php echo $product['naam']; ?></strong> is ontvangen.</p>
-<?php $totaal = $aantal * $product['prijs']; ?>
-<p>
-    Aantal: <?php echo htmlspecialchars($aantal); ?><br>
-    Totaal: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
+<div class="bedankt">
+    <h2>Bedankt, <?php echo $voornaam; ?>!</h2>
+    <p>Je bestelling van de <strong><?php echo $product['naam']; ?></strong> is ontvangen.</p>
+    <?php $totaal = $aantal * $product['prijs']; ?>
+    <p>
+        Aantal: <?php echo htmlspecialchars($aantal); ?><br>
+        Totaal: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
 </p>
+</div>
+<a href="index.php">Terug naar de winkel</a>
 <?php include "included/footer.php"; ?>
