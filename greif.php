@@ -38,7 +38,6 @@ voertuig een fascinerend onderwerp voor liefhebbers van militaire modelbouw en h
 <a href="index.php">Terug</a>
 </div>
 
-</div>
 
 
 <?php include "included/footer.php"; ?>

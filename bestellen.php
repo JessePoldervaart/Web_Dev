@@ -1,10 +1,21 @@
 
 
+<?php
+include "includes/db.php";
+// Welk product wordt besteld? bestellen.php?id=1
+$id = $_GET['id'] ?? 0;
+$stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
+$stmt->execute([$id]);
+$product = $stmt->fetch();
+?>
 <?php include "included/header.php"; ?>
 
 
 
-<h2>Bestellen: Nike Air Max 90</h2>
+<h2>Bestellen: <?php echo $product['naam']; ?></h2>
+<form action="bedankt.php" method="post" class="formulier">
+<!-- Onzichtbaar veld: stuurt mee welk product besteld wordt -->
+<input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
 
 <form class="formulier">
 
