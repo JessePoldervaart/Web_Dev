@@ -4,6 +4,16 @@ include "includes/db.php";
 // Haal alle producten uit de database
 $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
 ?>
+<?php
+include "includes/db.php";
+// Het id uit de link: detail.php?id=2 geeft 2
+$id = $_GET['id'] ?? 0;
+// Haal het product met dit id uit de database
+$stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
+$stmt->execute([$id]);
+$product = $stmt->fetch();
+echo "Je hebt product " . $id . " gekozen.";
+?>
 <?php include "included/header.php"; ?>
 
 
