@@ -10,7 +10,7 @@ $product = $stmt->fetch();
 ?>
 <?php include "included/header.php"; ?>
 
-
+<div class="bestellen">
 
 <h2>Bestellen: <?php echo $product['naam']; ?></h2>
 <form action="bedankt.php" method="post" class="formulier">
@@ -53,7 +53,7 @@ $product = $stmt->fetch();
 
 </form>
 
-
+</div>
 
 
 
