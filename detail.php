@@ -17,7 +17,7 @@ $product = $stmt->fetch();
     <div class="detail">
         <div class="img">
          
-        <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>">
+        <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>" width="500">
         </div>
         <div class="info">
             <h2><?php echo $product['naam']; ?></h2>
