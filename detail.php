@@ -10,13 +10,15 @@ $product = $stmt->fetch();
 ?>
 <?php include "included/header.php"; ?>
 
-<a href="index.php">&larr; Terug naar alle producten</a>
+
 
 <?php if ($product) { ?>
+
 <div class="product_specific">
     <div class="detail">
+        
         <div class="img">
-         
+         <a href="index.php">&larr; Terug naar alle producten</a>
         <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>" width="500">
         </div>
         <div class="info">

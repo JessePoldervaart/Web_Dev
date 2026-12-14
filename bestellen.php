@@ -21,17 +21,27 @@ $product = $stmt->fetch();
 
 <div class="veld">
     <label for="voornaam">Voornaam</label>
-    <input type="text" id="voornaam" name="voornaam" placeholder="..." required>
+    <input type="text" id="voornaam" name="voornaam" placeholder="Jan" required>
 </div>
 
 <div class="veld">
     <label for="achternaam">Achternaam</label>
-    <input type="text" id="achternaam" name="achternaam" placeholder="..." required>
+    <input type="text" id="achternaam" name="achternaam" placeholder="Jansen" required>
 </div>
 
 <div class="veld">
     <label for="email">E-mailadres</label>
-    <input type="email" id="email" name="email" placeholder="..." required>
+    <input type="email" id="email" name="email" placeholder="jan.jansen@example.com" required>
+</div>
+
+<div class="veld">
+    <label for="bezorgadres">Bezorgadres</label>
+    <input type="text" id="bezorgadres" name="bezorgadres" placeholder="Straatnaam 123" required>
+</div>
+
+<div class="veld">
+    <label for="postcode">Postcode</label>
+    <input type="text" id="postcode" name="postcode" placeholder="1234 AB" required>
 </div>
 
 <div class="veld">
